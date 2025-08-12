@@ -1,0 +1,4 @@
+rootProject.name = 'message_system'
+include 'producer_wikimedia'
+include 'consumer_wikimedia'
+
